@@ -1,0 +1,310 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap');
+
+h1,
+h2,
+h3 {
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #ccc;
+}
+
+p,
+li,span {
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #ccc;
+}
+
+.heero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+body {
+    background: #1c3336;
+    background: linear-gradient(179deg, rgba(28, 51, 54, 1) 0%, rgba(34, 58, 64, 1) 47%, rgba(0, 0, 0, 1) 100%);
+    margin: 0%;
+}
+
+img {
+    width: 150px;
+    height: 50px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #1c3336;
+    height: 100px;
+}
+
+.hero {
+    position: relative;
+    height: 600px;
+    background: url("./herosection3.png");
+    overflow: hidden;
+    margin: 0%;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: inherit;
+    filter: blur(0);
+    transform: scale(1.1);
+    transition: filter 0.4s ease;
+}
+
+.hero:hover::before {
+    filter: blur(2px);
+}
+
+.content {
+    position: relative;
+    z-index: 1;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 60px;
+}
+
+.findus,
+.features h1 {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.search {
+    position: relative;
+    width: var(--width-input);
+    border: solid 1.5px var(--default-color);
+    border-radius: 80px;
+    background: none;
+    padding-left: 1rem;
+    font-size: 10px;
+    color: var(--color-active-input);
+    transition: border var(--transition);
+    --default-color: #9e9e9e;
+    --color-text: #ccc;
+    --color-active: #1a73e8;
+    --color-active-input: #f5f5f5;
+    --transition: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+    --width-input: 120px;
+    height: 20px;
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 2px;
+}
+
+.searcch {
+    outline: none;
+    cursor: pointer;
+    border: none;
+    height: 20px;
+    width: 80px;
+    margin: 0;
+    font-family: 'Orbitron', sans-serif;
+    position: relative;
+    display: inline-block;
+    letter-spacing: 0.05rem;
+    font-weight: 700;
+    font-size: 12px;
+    border-radius: 500px;
+    overflow: hidden;
+    background: #1E3F42;
+    color: ghostwhite;
+}
+
+button span {
+    position: relative;
+    z-index: 10;
+    transition: color 0.4s;
+}
+
+.searcch:hover span {
+    color: black;
+}
+
+.searcch::before,
+.searcch::after {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.searcch::before {
+    content: "";
+    background: #000;
+    width: 120%;
+    left: -10%;
+    transform: skew(30deg);
+    transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
+}
+
+.searcch:hover::before {
+    transform: translate3d(100%, 0, 0);
+}
+
+.fea {
+    display: flex;
+    justify-content: space-between;
+    align-items: first baseline;
+    padding: 20px;
+}
+
+.ffre {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+}
+
+.fa-brands,
+.fa-regular {
+    font-size: 60px;
+    color: #11b1bd;
+    text-shadow:
+        0 0 2px #11B1BD,
+        0 0 5px #11B1BD,
+        0 0 10px #11B1BD,
+        0 0 20px #11B1BD;
+    transition: all 0.5s ease;
+}
+
+.fa-brands:hover,
+.fa-regular:hover {
+    text-shadow:
+        0 0 10px #11B1BD,
+        0 0 20px #11B1BD,
+        0 0 30px #11B1BD,
+        0 0 60px #11B1BD;
+}
+
+.foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+footer p {
+    color: #ccc;
+}
+
+footer {
+    padding-left: 20px;
+    padding-right: 20px;
+
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+}
+
+nav ul li {
+    margin: 10px;
+}
+
+nav ul a {
+    text-decoration: none;
+    font-size: 15px;
+    color: #ccc;
+}
+
+a {
+    position: relative;
+    color: white;
+    text-decoration: none;
+}
+
+a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #0F6A70;
+    transition: width 0.3s ease;
+}
+
+a:hover::after {
+    width: 100%;
+}
+/* From Uiverse.io by Rodrypaladin */ 
+.button {
+  background-image: linear-gradient(to right bottom, rgba(39, 148, 148, 0.8), rgba(0, 213, 255, 0.8), rgba(0, 255, 170, 0.8),rgb(1, 255, 115), rgb(1, 255, 115));
+  border: none;
+  font-size: 1.2em;
+  border-radius: 1.5em;
+  padding: 4px;
+  transition: border-top-left-radius 0.2s ease-in, 
+  border-top-right-radius 0.2s ease-in 0.15s, 
+  border-bottom-right-radius 0.2s ease-in 0.3s,
+  border-bottom-left-radius 0.2s ease-in 0.45s, 
+  padding 0.2s ease-in;
+  position: relative;
+}
+
+.button__int {
+  background-color: #212121;
+  color: white;
+  border-radius: 1.3em;
+  padding: 10px 40px;
+  transition: all 0.2s ease-in,
+  border-top-left-radius 0.2s ease-in, 
+  border-top-right-radius 0.2s ease-in 0.15s, 
+  border-bottom-right-radius 0.2s ease-in 0.3s,
+  border-bottom-left-radius 0.2s ease-in 0.45s,
+  padding 0.2s ease-in;
+  font-weight: 600;
+  z-index: -1;
+  box-shadow: -15px -10px 30px -5px rgba(39, 148, 148, 0.8),
+    15px -10px 30px -5px rgba(0, 213, 255, 0.8),
+    15px 10px 30px -5px rgba(0, 255, 170, 0.8),
+    -15px 10px 30px -5px rgb(1, 255, 115);
+}
+.button { 
+    margin-top: 80px;
+}
+
+.button:active .button__int {
+  padding: 10px 30px;
+}
+
+.button:hover {
+  border-radius: 0;
+}
+
+.button:hover .button__int {
+  border-radius: 0;
+}
+
+.button:hover .button__int {
+  box-shadow: -25px -10px 30px -5px rgba(39, 148, 148, 0.8),
+    25px -10px 30px -5px rgba(0, 213, 255, 0.8),
+    25px 10px 30px -5px rgba(0, 255, 170, 0.8),
+    -25px 10px 30px -5px rgb(1, 255, 115);
+}
